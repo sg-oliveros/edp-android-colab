@@ -81,7 +81,7 @@ fun  prelimExam() {
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
-                    "RJ", color = MaterialTheme.colorScheme.onPrimary,
+                    "RJ", color = MaterialTheme.colorScheme.secondary,
                     style = MaterialTheme.typography.headlineSmall
                 )
             }
@@ -129,7 +129,7 @@ fun InfoRow(icon: ImageVector, label: String, value: String) {
     ) {
         Icon(icon,
             contentDescription = label,
-            tint = MaterialTheme.colorScheme.primary)
+            tint = MaterialTheme.colorScheme.onPrimary)
 
         Spacer(Modifier.width(16.dp))
 
