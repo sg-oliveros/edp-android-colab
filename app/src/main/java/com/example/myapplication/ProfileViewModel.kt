@@ -53,4 +53,8 @@ class ProfileViewModel : ViewModel() {
     // --- Preview toggle ---
     fun showPreview() = _uiState.update { it.copy(isPreview = true) }
     fun backToEdit() = _uiState.update { it.copy(isPreview = false) }
+
+    fun clearForm() {
+        _uiState.value = ProfileUiState()
+    }
 }
